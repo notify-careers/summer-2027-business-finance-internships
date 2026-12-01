@@ -1,6 +1,6 @@
 # Summer 2027 Business & Finance Internships: other countries
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new internships every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new internships by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**
 
 33 open roles. Last updated: 2026-11-30. [All lists](../README.md)
 
@@ -64,4 +64,4 @@
 | **National Laboratory of the Rockies** | Graduate (Summer) Intern - Energy Law and Policy Analysis | Ümraniye +1 (remote), Turkey | [Apply](https://nrel.wd5.myworkdayjobs.com/NLR/job/Remote-Site/Graduate--Summer--Intern---Energy-Law-and-Policy-Analysis_R14646) | Nov 23 🆕 |
 | **Caterpillar** | Práctica Profesional - Human Resources Intern \| Inicio Enero 2027 | Santiago +1, Chile | [Apply](https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Santiago-Region-Metropolitana-de-Santiago/Prctica-Profesional---Human-Resources-Intern---Inicio-Enero-2027_R0000406065) | Nov 18 |
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new internships every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new internships by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**

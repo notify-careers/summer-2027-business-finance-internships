@@ -1,6 +1,6 @@
 # Summer 2027 Business & Finance Internships in United Kingdom
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new internships every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new internships by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**
 
 182 open roles. Last updated: 2026-11-30. [All lists](../README.md)
 
@@ -218,4 +218,4 @@
 | **Barclays** | 2027 Compliance Analyst Summer Internship Programme London | Greater London +1 | [Apply](https://barclays.wd3.myworkdayjobs.com/external_career_site_barclays/job/canary-wharf-1-churchill-place/xmlname-2027-compliance-analyst-summer-internship-programme-london_jr-0000128942) | Sep 9 |
 | **Barclays** | 2027 Human Resources Analyst Summer Internship Programme London | Greater London +1 | [Apply](https://barclays.wd3.myworkdayjobs.com/external_career_site_barclays/job/canary-wharf-1-churchill-place/xmlname-2027-human-resources-analyst-summer-internship-programme-london_jr-0000129142) | Sep 9 |
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new internships every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new internships by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**

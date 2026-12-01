@@ -1,6 +1,6 @@
 # Summer 2027 Operations & Customer Success Internships (US)
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new internships every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new internships by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**
 
 711 open roles. Last updated: 2026-11-30. [All lists](../README.md)
 
@@ -720,4 +720,4 @@
 | **Regions Bank** | 2027 ETP Intern - Technology, Operations, Digital, and Data - Technology | Hoover, AL | [Apply](https://regions.wd5.myworkdayjobs.com/regions_careers/job/hoover-al---riverchase-operations-center-birmingham-al/xmlname-2027-etp-intern---technology--operations--digital--and-data---technology_r105425) | Aug 19 |
 | **Target** | Store Executive Intern (Store Leadership Intern) - Denver, CO (Starting Summer 2027) | Littleton, CO +4 | [Apply](https://target.wd5.myworkdayjobs.com/targetcareers/job/9390-w-cross-dr-littletonco-80123-2202/store-executive-intern--store-leadership-intern----denver--co--starting-summer-2027-_r0000446491) | Jul 27 |
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new internships every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new internships by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**

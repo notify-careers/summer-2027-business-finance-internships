@@ -1,6 +1,6 @@
 # Summer 2027 Business & Finance Internships in China
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new internships every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new internships by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**
 
 20 open roles. Last updated: 2026-11-30. [All lists](../README.md)
 
@@ -51,4 +51,4 @@
 | **MUFG Union Bank N. A** | Summer Internship Programme 2027 – Global Compliance | Kowloon +1 | [Apply](https://mufgub.wd3.myworkdayjobs.com/mufg-careers/job/hong-kong---airside/summer-internship-programme-2027---global-compliance_10079446-wd-1) | Sep 14 |
 | **MUFG** | Summer Internship Programme 2027 – Global Compliance | Hong Kong +1 | [Apply](https://mufgub.wd3.myworkdayjobs.com/mufg-earlycareers/job/hong-kong---airside/summer-internship-programme-2027---global-compliance_10079446-wd) | Sep 13 |
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new internships every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new internships by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**

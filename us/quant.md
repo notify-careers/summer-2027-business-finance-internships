@@ -1,6 +1,6 @@
 # Summer 2027 Quant & Trading Internships (US)
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new internships every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new internships by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**
 
 9 open roles. Last updated: 2026-11-30. [All lists](../README.md)
 
@@ -18,4 +18,4 @@
 | **Akuna Capital** | Quantitative Research Intern, Summer 2027 | Chicago, IL | [Apply](https://www.akunacapital.com/careers/job/8036614/?gh_jid=8036614) | Jul 18 |
 | **Tower Research Capital** | Quantitative Developer Intern - Summer 2027 | New York, NY +1 | [Apply](https://www.tower-research.com/open-positions/?gh_jid=8044334) | Jul 5 |
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new internships every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new internships by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**

@@ -1,6 +1,6 @@
 # Summer 2027 Finance & Accounting Internships (US)
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new internships every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new internships by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**
 
 513 open roles. Last updated: 2026-11-30. [All lists](../README.md)
 
@@ -522,4 +522,4 @@
 | **Protiviti** | Dallas Internal Audit and Financial Advisory Intern - 2027 | Dallas, TX | [Apply](https://roberthalf.wd1.myworkdayjobs.com/protivitina/job/dallas/dallas-internal-audit-and-financial-advisory-intern---2027_jr-258905-1) | Nov 17 |
 | **Protiviti** | Atlanta Internal Audit and Financial Advisory Intern - 2027 | Atlanta, GA | [Apply](https://roberthalf.wd1.myworkdayjobs.com/protivitina/job/atlanta---peachtree-rd/atlanta-internal-audit-and-financial-advisory-intern---2027_jr-258876) | Nov 17 |
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new internships every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new internships by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**

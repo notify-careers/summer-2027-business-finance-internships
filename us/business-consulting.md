@@ -1,6 +1,6 @@
 # Summer 2027 Business, Strategy & Consulting Internships (US)
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new internships every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new internships by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**
 
 776 open roles. Last updated: 2026-11-30. [All lists](../README.md)
 
@@ -785,4 +785,4 @@
 | **Netsmart** | Business Development Representative Intern (Summer 2027 Internship) | Overland Park, KS | [Apply](https://ntst.wd1.myworkdayjobs.com/careers/job/overland-park-ks/business-development-representative-intern---summer-2027-internship-_r015663) | Aug 2 |
 | **Protiviti** | Charlotte Technology Consulting Intern - 2027 | Charlotte, NC | [Apply](https://roberthalf.wd1.myworkdayjobs.com/protivitina/job/charlotte/charlotte-technology-consulting-intern---2027_jr-258879) | Nov 17 |
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new internships every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new internships by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**

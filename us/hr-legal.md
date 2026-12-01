@@ -1,6 +1,6 @@
 # Summer 2027 HR & Legal Internships (US)
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new internships every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new internships by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**
 
 288 open roles. Last updated: 2026-11-30. [All lists](../README.md)
 
@@ -297,4 +297,4 @@
 | **Roche** | 2027 Summer Intern - Quality, Regulatory, and External Affairs (QR&E) | Karlovy Vary, Czechia +5 | [Apply](https://roche.wd3.myworkdayjobs.com/roche-ext/job/indianapolis/xmlname-2027-summer-intern----quality--regulatory--and-external-affairs--qr-e-_202608-121913) | Sep 2 |
 | **Protiviti** | Metro DC Legal, Risk and Compliance Intern - 2027 | Washington, DC | [Apply](https://roberthalf.wd1.myworkdayjobs.com/protivitina/job/washington-dc---mclean/metro-dc-legal--risk-and-compliance-intern---2027_jr-258922-2) | Nov 17 |
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new internships every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new internships by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**

@@ -1,6 +1,6 @@
 # Summer 2027 Business & Finance Internships in France
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new internships every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new internships by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**
 
 33 open roles. Last updated: 2026-11-30. [All lists](../README.md)
 
@@ -64,4 +64,4 @@
 | **Procter & Gamble** | Summer Internship 2027: Human Resources | Sainte-Savine +1 | [Apply](https://pg.wd5.myworkdayjobs.com/1000/job/istanbul-general-office/summer-internship-2027--human-resources_r000160916) | Nov 1 |
 | **AXA** | Internship - Corporate Law - July 2027 | Ile-de-France +1 (remote) | [Apply](https://careers-en-axa.icims.com/jobs/27857/job) | Sep 25 |
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new internships every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new internships by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**

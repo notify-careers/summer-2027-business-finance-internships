@@ -1,6 +1,6 @@
 # Summer 2027 Business & Finance Internships in Spain
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new internships every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new internships by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**
 
 30 open roles. Last updated: 2026-11-30. [All lists](../README.md)
 
@@ -56,4 +56,4 @@
 | **Airbus** | #XPLORER 2027 Customer Support Centers improvement project | Getafe +1 | [Apply](https://ag.wd3.myworkdayjobs.com/airbus/job/getafe-area/xmlname--xplorer-2027-customer-support-centers-improvement-project_jr10437926) | Sep 15 |
 | **Cardinal Health** | Operations Internship (Summer 2027) | Valencia +1 | [Apply](https://cardinalhealth.wd1.myworkdayjobs.com/ext/job/ca-valencia/operations-internship--summer-2027-_20186759) | Sep 1 |
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new internships every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new internships by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**

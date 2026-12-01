@@ -1,6 +1,6 @@
 # Summer 2027 Business & Finance Internships in Malaysia
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new internships every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new internships by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**
 
 8 open roles. Last updated: 2026-11-30. [All lists](../README.md)
 
@@ -34,4 +34,4 @@
 | **Bosch** | Internship in Management - 2027 | George Town +1 | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000163971344) | Nov 26 🆕 |
 | **Procter & Gamble** | Human Resources Internship - P&G 2027 Management Internship | Petaling Jaya +1 | [Apply](https://pg.wd5.myworkdayjobs.com/1000/job/petaling-jaya/human-resources-internship---p-g-2027-management-internship_r000159008) | Sep 10 |
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new internships every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new internships by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**

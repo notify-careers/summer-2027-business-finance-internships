@@ -1,6 +1,6 @@
 # Summer 2027 Business & Finance Internships in Saudi Arabia
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new internships every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new internships by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**
 
 7 open roles. Last updated: 2026-11-30. [All lists](../README.md)
 
@@ -33,4 +33,4 @@
 | **Amazon** | 2027 HR Intern, Amazon Operations | Riyadh Region | [Apply](https://www.amazon.jobs/en/jobs/10555814) | Sep 21 |
 | **Procter & Gamble** | P&G LEADgen Internship Program 2027 (Jeddah) | Makkah Region +1 | [Apply](https://pg.wd5.myworkdayjobs.com/1000/job/jeddah-jameel-square-office/p-g-leadgen-internship-program-2027--jeddah-_r000158842) | Sep 8 |
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new internships every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new internships by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**

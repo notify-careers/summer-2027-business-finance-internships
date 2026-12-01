@@ -1,6 +1,6 @@
 # Summer 2027 Business & Finance Internships
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new internships every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new internships by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**
 
 Summer 2027 finance, accounting, investment banking, quant, consulting, marketing and business internships. US and international, updated weekly.
 
@@ -215,4 +215,4 @@ Summer 2027 finance, accounting, investment banking, quant, consulting, marketin
 - Found a broken link or a role that has closed? Open an issue.
 - Browse every open role with filters at [notify.careers](https://notify.careers/?utm_source=github&utm_medium=list).
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new internships every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new internships by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**

@@ -1,6 +1,6 @@
 # Summer 2027 Business & Finance Internships in Belgium
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new internships every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new internships by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**
 
 10 open roles. Last updated: 2026-11-30. [All lists](../README.md)
 
@@ -41,4 +41,4 @@
 | **Amazon** | Public Policy Manager Intern – Q1 2027, EU Public Policy team | Brussels-Capital +1 | [Apply](https://www.amazon.jobs/en/jobs/10531399) | Sep 7 |
 | **PricewaterhouseCoopers (PwC)** | Internship in Governance Risk and Compliance - Financial Services 2026-2027 | Brussels-Capital +1 | [Apply](https://pwc.wd3.myworkdayjobs.com/global_campus_careers/job/brussels/internship-in-governance-risk-and-compliance---financial-services-2026-2027_760187wd) | Sep 7 |
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new internships every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new internships by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**

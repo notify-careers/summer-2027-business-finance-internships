@@ -1,6 +1,6 @@
 # Summer 2027 Business & Finance Internships in Thailand
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new internships every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new internships by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**
 
 25 open roles. Last updated: 2026-11-30. [All lists](../README.md)
 
@@ -56,4 +56,4 @@
 | **Bosch** | Internship 2027, Human Resouces and Internship Management, Power Solutions (HmjP/HRL) | ตำบล ปลวกแดง +1 | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000156222849) | Oct 18 |
 | **Bosch** | Internship 2027, Payroll Administration, Power Solutions (HmjP/HRL) | ตำบล ปลวกแดง +1 | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000154936021) | Oct 12 |
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new internships every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new internships by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**

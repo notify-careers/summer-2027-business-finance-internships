@@ -1,6 +1,6 @@
 # Summer 2027 Business & Finance Internships in South Korea
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new internships every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new internships by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**
 
 7 open roles. Last updated: 2026-11-30. [All lists](../README.md)
 
@@ -33,4 +33,4 @@
 |---|---|---|---|---|
 | **TikTok** | Creator Event Operations Project Intern (TikTok LIVE-NEA-South Korea) - 2027 Start | Seoul | [Apply](https://lifeattiktok.com/search/7688301697621920053) | Sep 22 |
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new internships every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new internships by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**

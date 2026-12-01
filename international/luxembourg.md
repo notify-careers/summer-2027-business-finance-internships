@@ -1,6 +1,6 @@
 # Summer 2027 Business & Finance Internships in Luxembourg
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new internships every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new internships by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**
 
 9 open roles. Last updated: 2026-11-30. [All lists](../README.md)
 
@@ -35,4 +35,4 @@
 | **Ardian** | Compliance Analyst Intern - July 2027 \| Luxembourg (M/F) | Luxembourg | [Apply](https://ardian.wd103.myworkdayjobs.com/ardiancareers/job/luxembourg/compliance-analyst-intern---july-2027---luxembourg--m-f-_jr1002297) | Nov 4 |
 | **Ardian** | Legal Intern - July 2027 \| Luxembourg (M/F) | Luxembourg | [Apply](https://ardian.wd103.myworkdayjobs.com/ardiancareers/job/luxembourg/legal-intern---july-2027---luxembourg--m-f-_jr1002260) | Oct 6 |
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new internships every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new internships by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**

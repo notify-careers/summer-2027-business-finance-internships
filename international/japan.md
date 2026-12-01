@@ -1,6 +1,6 @@
 # Summer 2027 Business & Finance Internships in Japan
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new internships every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new internships by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**
 
 9 open roles. Last updated: 2026-11-30. [All lists](../README.md)
 
@@ -35,4 +35,4 @@
 | **Johnson & Johnson** | 2027 Japan International Recruitment and Development Program (IRDP Internship) | Chiyoda | [Apply](https://jj.wd5.myworkdayjobs.com/jj/job/chiyoda-tokyo-japan/xmlname-2027-japan-international-recruitment-and-development-program--irdp-internship-_r-099429) | Sep 15 |
 | **Johnson & Johnson** | 2027 Japan International Recruitment and Development Program (IRDP Fulltime) | Chiyoda | [Apply](https://jj.wd5.myworkdayjobs.com/jj/job/chiyoda-tokyo-japan/xmlname-2027-japan-international-recruitment-and-development-program--irdp-fulltime-_r-099676) | Sep 15 |
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new internships every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new internships by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**

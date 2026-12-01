@@ -1,6 +1,6 @@
 # Summer 2027 Business & Finance Internships in Netherlands
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new internships every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new internships by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**
 
 8 open roles. Last updated: 2026-11-30. [All lists](../README.md)
 
@@ -34,4 +34,4 @@
 | **SAS** | Customer Success Intern\| CareerStart Internship Program 2027 | Huizen +1 (remote) | [Apply](https://globalcareers-sas.icims.com/jobs/43404/job) | Nov 26 🆕 |
 | **TikTok** | Logistics Operations Project Intern (TikTok Shop) - 2027 Start | Amsterdam +1 | [Apply](https://lifeattiktok.com/search/7691270507140892981) | Sep 30 |
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new internships every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new internships by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**

@@ -1,6 +1,6 @@
 # Summer 2027 Business & Finance Internships in Canada
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new internships every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new internships by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**
 
 128 open roles. Last updated: 2026-11-30. [All lists](../README.md)
 
@@ -159,4 +159,4 @@
 | **Hitachi** | Product HSE Compliance Engineering Intern (Summer 2027, 16months) | Ontario +1 | [Apply](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/toronto-ontario-canada/product-hse-compliance-engineering-intern--summer-2027--16months-_r0145360) | Oct 4 |
 | **British Columbia Investment Management Corporation** | Compliance Co-op/Internship (Winter 2027 and/or Summer 2027) | Victoria +1 | [Apply](https://bci.wd10.myworkdayjobs.com/bci_careers/job/victoria-bc/compliance-co-op-internship--winter-2027-or-winter-2027---summer-2027-_jr101561) | Sep 17 |
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new internships every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new internships by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**

@@ -1,6 +1,6 @@
 # Summer 2027 Business & Finance Internships in South Africa
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new internships every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new internships by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**
 
 6 open roles. Last updated: 2026-11-30. [All lists](../README.md)
 
@@ -27,4 +27,4 @@
 | **Amazon** | Logistics Specialist - 2027 Internship | Cape Town +1 | [Apply](https://www.amazon.jobs/en/jobs/10571815) | Oct 6 |
 | **Amazon** | Data Center Engineering Operations - 2027 Internship | Cape Town +1 | [Apply](https://www.amazon.jobs/en/jobs/10566414) | Sep 30 |
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new internships every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new internships by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**

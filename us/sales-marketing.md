@@ -1,6 +1,6 @@
 # Summer 2027 Sales & Marketing Internships (US)
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new internships every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new internships by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**
 
 682 open roles. Last updated: 2026-11-30. [All lists](../README.md)
 
@@ -691,4 +691,4 @@
 | **KeyBank** | 2027 Summer Commercial Bank Internship - Cleveland | Cleveland, OH | [Apply](https://keybank.wd5.myworkdayjobs.com/external_career_site/job/cleveland-oh/xmlname-2027-summer-commercial-bank-internship---cleveland_r-41393-1) | Aug 26 |
 | **Oliver Wyman** | Summer 2027 Intern - Insurance | Chesterfield, VA +4 | [Apply](https://mmc.wd1.myworkdayjobs.com/MMC/job/Chesterfield---Maryville/Summer-2027-Intern---Insurance_R_359206) | Jul 20 |
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new internships every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new internships by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**

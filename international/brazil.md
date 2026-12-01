@@ -1,6 +1,6 @@
 # Summer 2027 Business & Finance Internships in Brazil
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new internships every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new internships by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**
 
 20 open roles. Last updated: 2026-11-30. [All lists](../README.md)
 
@@ -51,4 +51,4 @@
 | **Amazon** | Amazon Intern Program 2027 \| Human Resources (HR) | São Paulo | [Apply](https://www.amazon.jobs/en/jobs/10593835) | Oct 29 |
 | **Amazon** | Amazon Intern Program 2027 \| Human Resources - BETIM, MG | Betim +1 | [Apply](https://www.amazon.jobs/en/jobs/10593858) | Oct 29 |
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new internships every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new internships by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**

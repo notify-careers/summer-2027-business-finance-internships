@@ -1,6 +1,6 @@
 # Summer 2027 Business & Finance Internships in United Arab Emirates
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new internships every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new internships by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**
 
 11 open roles. Last updated: 2026-11-30. [All lists](../README.md)
 
@@ -37,4 +37,4 @@
 | **Amazon** | Data Center Engineering Operations - 2027 Internship , DCEO | Dubai | [Apply](https://www.amazon.jobs/en/jobs/10574531) | Oct 8 |
 | **Amazon** | 2027 Operations Intern, FC Operations | Abu Dhabi +2 | [Apply](https://www.amazon.jobs/en/jobs/10557562) | Sep 22 |
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new internships every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new internships by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**
